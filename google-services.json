@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "3107927448",
+    "project_id": "siguler",
+    "storage_bucket": "siguler.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3107927448:android:069b6507d94e7d4be427ed",
+        "android_client_info": {
+          "package_name": "com.project3.siguler"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3107927448-gkfgb7b57s2ascr6olh785ok5q0apgad.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.project3.siguler",
+            "certificate_hash": "20f2c161592fbb2875d699e9b21983bbf6578028"
+          }
+        },
+        {
+          "client_id": "3107927448-4ktl12utnmodphv4gp9p26b7bcrk8q65.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8RIk_Ju9I5TXlIvOWjYlobZCnlIK_VDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3107927448-4ktl12utnmodphv4gp9p26b7bcrk8q65.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
